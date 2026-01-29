@@ -1,7 +1,7 @@
 import axios from 'axios';
 
-const CLIENT_ID = '20GKjGGpYBkTpHZpMnJZ6SsAnzzVIIrG';
-const CLIENT_SECRET = 'ltzwAaS0jW168ag7';
+const CLIENT_ID = import.meta.env.VITE_AMADEUS_CLIENT_ID;
+const CLIENT_SECRET = import.meta.env.VITE_AMADEUS_CLIENT_SECRET;
 // Use local proxy to avoid CORS issues
 const BASE_URL = '/api';
 
